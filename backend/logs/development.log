@@ -1,0 +1,885 @@
+2025-10-18 18:06:18,126 - __main__ - ERROR - GLM AI服务初始化失败: GLM API密钥未正确配置，请检查.env文件中的ZHIPU_API_KEY
+2025-10-18 18:06:18,126 - __main__ - INFO - 启动GLM AI角色扮演
+2025-10-18 18:06:18,136 - werkzeug - WARNING -  * Debugger is active!
+2025-10-18 18:06:18,160 - werkzeug - INFO -  * Debugger PIN: 607-298-612
+2025-10-18 18:06:28,563 - werkzeug - INFO -  * Detected change in 'D:\\wai\\Project\\Python\\dream-dialogue-platform\\backend\\app.py', reloading
+2025-10-18 18:06:28,997 - __main__ - ERROR - GLM AI服务初始化失败: GLM API密钥未正确配置，请检查.env文件中的ZHIPU_API_KEY
+2025-10-18 18:06:28,997 - __main__ - INFO - 启动GLM AI角色扮演
+2025-10-18 18:06:29,013 - __main__ - INFO - 运行模式: 开发
+2025-10-18 18:06:29,013 - __main__ - INFO - 日志级别: DEBUG
+2025-10-18 18:06:29,013 - __main__ - INFO - 服务地址: http://0.0.0.0:5000
+2025-10-18 18:06:29,033 - werkzeug - WARNING -  * Debugger is active!
+2025-10-18 18:06:29,053 - werkzeug - INFO -  * Debugger PIN: 607-298-612
+2025-10-18 18:06:56,038 - werkzeug - INFO -  * Detected change in 'D:\\wai\\Project\\Python\\dream-dialogue-platform\\backend\\serve_static.py', reloading
+2025-10-18 18:06:56,496 - __main__ - ERROR - GLM AI服务初始化失败: GLM API密钥未正确配置，请检查.env文件中的ZHIPU_API_KEY
+2025-10-18 18:06:56,496 - __main__ - INFO - 启动GLM AI角色扮演
+2025-10-18 18:06:56,496 - __main__ - INFO - 运行模式: 开发
+2025-10-18 18:06:56,496 - __main__ - INFO - 日志级别: DEBUG
+2025-10-18 18:06:56,496 - __main__ - INFO - 服务地址: http://0.0.0.0:5000
+2025-10-18 18:06:56,496 - werkzeug - WARNING -  * Debugger is active!
+2025-10-18 18:06:56,530 - werkzeug - INFO -  * Debugger PIN: 607-298-612
+2025-10-18 18:07:10,101 - __main__ - ERROR - GLM AI服务初始化失败: GLM API密钥未正确配置，请检查.env文件中的ZHIPU_API_KEY
+2025-10-18 18:07:10,101 - __main__ - INFO - 启动GLM AI角色扮演
+2025-10-18 18:07:10,101 - __main__ - INFO - 运行模式: 开发
+2025-10-18 18:07:10,101 - __main__ - INFO - 日志级别: DEBUG
+2025-10-18 18:07:10,101 - __main__ - INFO - 服务地址: http://0.0.0.0:5000
+2025-10-18 18:07:10,173 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.113:5000
+2025-10-18 18:07:10,174 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-10-18 18:07:10,179 - werkzeug - INFO -  * Restarting with stat
+2025-10-18 18:07:10,579 - __main__ - ERROR - GLM AI服务初始化失败: GLM API密钥未正确配置，请检查.env文件中的ZHIPU_API_KEY
+2025-10-18 18:07:10,579 - __main__ - INFO - 启动GLM AI角色扮演
+2025-10-18 18:07:10,579 - __main__ - INFO - 运行模式: 开发
+2025-10-18 18:07:10,579 - __main__ - INFO - 日志级别: DEBUG
+2025-10-18 18:07:10,579 - __main__ - INFO - 服务地址: http://0.0.0.0:5000
+2025-10-18 18:07:10,598 - werkzeug - WARNING -  * Debugger is active!
+2025-10-18 18:07:10,619 - werkzeug - INFO -  * Debugger PIN: 607-298-612
+2025-10-18 18:07:17,851 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 18:07:17] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 18:09:12,692 - __main__ - ERROR - GLM AI服务初始化失败: GLM API密钥未正确配置，请检查.env文件中的ZHIPU_API_KEY
+2025-10-18 18:09:12,692 - __main__ - INFO - 启动GLM AI角色扮演
+2025-10-18 18:09:12,692 - __main__ - INFO - 运行模式: 开发
+2025-10-18 18:09:12,692 - __main__ - INFO - 日志级别: DEBUG
+2025-10-18 18:09:12,692 - __main__ - INFO - 服务地址: http://0.0.0.0:5000
+2025-10-18 18:09:12,724 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.113:5000
+2025-10-18 18:09:12,724 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-10-18 18:09:12,724 - werkzeug - INFO -  * Restarting with stat
+2025-10-18 18:09:13,132 - __main__ - ERROR - GLM AI服务初始化失败: GLM API密钥未正确配置，请检查.env文件中的ZHIPU_API_KEY
+2025-10-18 18:09:13,132 - __main__ - INFO - 启动GLM AI角色扮演
+2025-10-18 18:09:13,132 - __main__ - INFO - 运行模式: 开发
+2025-10-18 18:09:13,132 - __main__ - INFO - 日志级别: DEBUG
+2025-10-18 18:09:13,132 - __main__ - INFO - 服务地址: http://0.0.0.0:5000
+2025-10-18 18:09:13,154 - werkzeug - WARNING -  * Debugger is active!
+2025-10-18 18:09:13,174 - werkzeug - INFO -  * Debugger PIN: 607-298-612
+2025-10-18 18:09:21,741 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 18:09:21] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 18:11:07,137 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 18:11:07] "[35m[1mGET /api/characters HTTP/1.1[0m" 503 -
+2025-10-18 18:11:07,137 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 18:11:07] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 18:11:07,396 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 18:11:07] "[35m[1mGET /api/characters HTTP/1.1[0m" 503 -
+2025-10-18 18:11:07,447 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 18:11:07] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 18:11:37,528 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 18:11:37] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 18:12:07,147 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 18:12:07] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 18:32:41,049 - __main__ - INFO - GLM AI服务初始化成功
+2025-10-18 18:32:41,128 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 18:32:42,486 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 18:32:42,500 - __main__ - WARNING - API密钥验证警告: API密钥无效
+2025-10-18 18:32:42,501 - __main__ - INFO - 启动GLM AI角色扮演
+2025-10-18 18:32:42,501 - __main__ - INFO - 运行模式: 开发
+2025-10-18 18:32:42,502 - __main__ - INFO - 日志级别: DEBUG
+2025-10-18 18:32:42,502 - __main__ - INFO - 服务地址: http://0.0.0.0:5000
+2025-10-18 18:32:42,713 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.113:5000
+2025-10-18 18:32:42,713 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-10-18 18:32:42,748 - werkzeug - INFO -  * Restarting with stat
+2025-10-18 18:32:43,165 - __main__ - INFO - GLM AI服务初始化成功
+2025-10-18 18:32:43,169 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 18:32:43,807 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 18:32:43,809 - __main__ - WARNING - API密钥验证警告: API密钥无效
+2025-10-18 18:32:43,810 - __main__ - INFO - 启动GLM AI角色扮演
+2025-10-18 18:32:43,811 - __main__ - INFO - 运行模式: 开发
+2025-10-18 18:32:43,811 - __main__ - INFO - 日志级别: DEBUG
+2025-10-18 18:32:43,811 - __main__ - INFO - 服务地址: http://0.0.0.0:5000
+2025-10-18 18:32:43,824 - werkzeug - WARNING -  * Debugger is active!
+2025-10-18 18:32:43,852 - werkzeug - INFO -  * Debugger PIN: 607-298-612
+2025-10-18 18:32:54,544 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 18:32:54] "[33mGET / HTTP/1.1[0m" 404 -
+2025-10-18 18:33:08,936 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 18:33:08] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 18:33:08,941 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 18:33:08,973 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 18:33:08] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 18:33:08,976 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 18:33:09,186 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 18:33:09] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 18:33:09,236 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 18:33:09] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 18:33:09,791 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 18:33:09,791 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 18:33:09] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 18:33:09,791 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 18:33:09,829 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 18:33:09,835 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 18:33:09] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 18:33:09,839 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 18:33:10,500 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 18:33:10,502 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 18:33:10] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 18:33:10,506 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 18:33:10,509 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 18:33:10] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 18:33:12,189 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 18:33:12] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 18:33:12,191 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 18:33:12,439 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 18:33:12] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 18:33:12,758 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 18:33:12,760 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 18:33:12] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 18:33:12,764 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 18:33:13,482 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 18:33:13,485 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 18:33:13] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 18:33:14,588 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 18:33:14] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 18:33:14,591 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 18:33:14,839 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 18:33:14] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 18:33:15,490 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 18:33:15,501 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 18:33:15] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 18:33:15,506 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 18:33:16,468 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 18:33:16,470 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 18:33:16] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 18:33:25,070 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 18:33:25] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 18:33:25,073 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 18:33:25,324 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 18:33:25] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 18:33:25,940 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 18:33:25,940 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 18:33:25] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 18:33:25,949 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 18:33:26,725 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 18:33:26,727 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 18:33:26] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 18:34:01,719 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 18:34:02,601 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 18:34:02,603 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 18:34:02] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 18:34:09,503 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 18:34:09] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 18:34:32,594 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 18:34:32] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 18:34:32,598 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 18:34:32,861 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 18:34:32] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 18:34:33,380 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 18:34:33,382 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 18:34:33] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 18:34:33,387 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 18:34:34,053 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 18:34:34,055 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 18:34:34] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 18:48:33,452 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 18:48:33] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 19:23:16,377 - werkzeug - INFO -  * Detected change in 'D:\\wai\\Project\\Python\\dream-dialogue-platform\\backend\\glm_config.py', reloading
+2025-10-18 19:23:16,532 - werkzeug - INFO -  * Restarting with stat
+2025-10-18 19:23:22,777 - __main__ - INFO - GLM AI服务初始化成功
+2025-10-18 19:23:22,849 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:23:23,578 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:23:23,580 - __main__ - WARNING - API密钥验证警告: API密钥无效
+2025-10-18 19:23:23,581 - __main__ - INFO - 启动GLM AI角色扮演
+2025-10-18 19:23:23,581 - __main__ - INFO - 运行模式: 开发
+2025-10-18 19:23:23,581 - __main__ - INFO - 日志级别: DEBUG
+2025-10-18 19:23:23,581 - __main__ - INFO - 服务地址: http://0.0.0.0:5000
+2025-10-18 19:23:23,745 - werkzeug - WARNING -  * Debugger is active!
+2025-10-18 19:23:23,796 - werkzeug - INFO -  * Debugger PIN: 607-298-612
+2025-10-18 19:23:26,033 - werkzeug - INFO -  * Detected change in 'D:\\wai\\Project\\Python\\dream-dialogue-platform\\backend\\app.py', reloading
+2025-10-18 19:23:26,205 - werkzeug - INFO -  * Restarting with stat
+2025-10-18 19:23:27,452 - __main__ - INFO - GLM AI服务初始化成功
+2025-10-18 19:23:27,469 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:23:28,753 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:23:28,753 - __main__ - WARNING - API密钥验证警告: API密钥无效
+2025-10-18 19:23:28,753 - __main__ - INFO - 启动GLM AI角色扮演
+2025-10-18 19:23:28,753 - __main__ - INFO - 运行模式: 开发
+2025-10-18 19:23:28,753 - __main__ - INFO - 日志级别: DEBUG
+2025-10-18 19:23:28,753 - __main__ - INFO - 服务地址: http://0.0.0.0:5000
+2025-10-18 19:23:28,777 - werkzeug - WARNING -  * Debugger is active!
+2025-10-18 19:23:28,802 - werkzeug - INFO -  * Debugger PIN: 607-298-612
+2025-10-18 19:23:43,416 - __main__ - INFO - GLM AI服务初始化成功
+2025-10-18 19:23:43,416 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:23:43,987 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:23:43,989 - __main__ - WARNING - API密钥验证警告: API密钥无效
+2025-10-18 19:23:43,990 - __main__ - INFO - 启动GLM AI角色扮演
+2025-10-18 19:23:43,991 - __main__ - INFO - 运行模式: 开发
+2025-10-18 19:23:43,991 - __main__ - INFO - 日志级别: DEBUG
+2025-10-18 19:23:43,991 - __main__ - INFO - 服务地址: http://0.0.0.0:5000
+2025-10-18 19:23:44,062 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.113:5000
+2025-10-18 19:23:44,062 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-10-18 19:23:44,069 - werkzeug - INFO -  * Restarting with stat
+2025-10-18 19:23:44,508 - __main__ - INFO - GLM AI服务初始化成功
+2025-10-18 19:23:44,513 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:23:45,244 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:23:45,251 - __main__ - WARNING - API密钥验证警告: API密钥无效
+2025-10-18 19:23:45,253 - __main__ - INFO - 启动GLM AI角色扮演
+2025-10-18 19:23:45,254 - __main__ - INFO - 运行模式: 开发
+2025-10-18 19:23:45,254 - __main__ - INFO - 日志级别: DEBUG
+2025-10-18 19:23:45,254 - __main__ - INFO - 服务地址: http://0.0.0.0:5000
+2025-10-18 19:23:45,266 - werkzeug - WARNING -  * Debugger is active!
+2025-10-18 19:23:45,295 - werkzeug - INFO -  * Debugger PIN: 607-298-612
+2025-10-18 19:23:48,741 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:23:48] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 19:23:57,882 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:23:57] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 19:23:57,885 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:23:58,122 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:23:58] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 19:23:58,834 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:23:58,836 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:23:58] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 19:23:58,841 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:23:59,602 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:23:59,605 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:23:59] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 19:26:43,693 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:26:43] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 19:26:43,727 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:26:43,954 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:26:43] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 19:26:44,636 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:26:44,636 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:26:44] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 19:26:44,636 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:26:45,394 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:26:45,394 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:26:45] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 19:26:48,276 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:26:48] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 19:27:38,153 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:27:38] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 19:27:38,153 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:27:38,410 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:27:38] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 19:27:39,000 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:27:39,000 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:27:39] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 19:27:39,015 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:27:39,726 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:27:39,728 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:27:39] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 19:28:31,847 - __main__ - INFO - GLM AI服务初始化成功
+2025-10-18 19:28:31,928 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:28:32,929 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:28:32,929 - __main__ - WARNING - API密钥验证警告: API密钥无效
+2025-10-18 19:28:32,938 - __main__ - INFO - 启动GLM AI角色扮演
+2025-10-18 19:28:32,938 - __main__ - INFO - 运行模式: 开发
+2025-10-18 19:28:32,938 - __main__ - INFO - 日志级别: DEBUG
+2025-10-18 19:28:32,938 - __main__ - INFO - 服务地址: http://0.0.0.0:5000
+2025-10-18 19:28:33,193 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.113:5000
+2025-10-18 19:28:33,194 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-10-18 19:28:33,233 - werkzeug - INFO -  * Restarting with stat
+2025-10-18 19:28:33,678 - __main__ - INFO - GLM AI服务初始化成功
+2025-10-18 19:28:33,681 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:28:34,653 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:28:34,658 - __main__ - WARNING - API密钥验证警告: API密钥无效
+2025-10-18 19:28:34,658 - __main__ - INFO - 启动GLM AI角色扮演
+2025-10-18 19:28:34,658 - __main__ - INFO - 运行模式: 开发
+2025-10-18 19:28:34,658 - __main__ - INFO - 日志级别: DEBUG
+2025-10-18 19:28:34,658 - __main__ - INFO - 服务地址: http://0.0.0.0:5000
+2025-10-18 19:28:34,680 - werkzeug - WARNING -  * Debugger is active!
+2025-10-18 19:28:34,710 - werkzeug - INFO -  * Debugger PIN: 607-298-612
+2025-10-18 19:28:55,160 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:28:55] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 19:28:55,160 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:28:55,388 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:28:55] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 19:28:55,960 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:28:55,960 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:28:55] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 19:28:55,973 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:28:56,548 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:28:56,560 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:28:56] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 19:29:05,115 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:29:05] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 19:29:16,207 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:29:16] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 19:29:16,207 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:29:16,464 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:29:16] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 19:29:16,793 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:29:16,793 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:29:16] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 19:29:16,809 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:29:17,548 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:29:17,548 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:29:17] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 19:29:39,056 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:29:39] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 19:29:39,056 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:29:39,316 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:29:39] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 19:29:40,317 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:29:40,317 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:29:40] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 19:29:40,333 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:29:41,077 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:29:41,077 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:29:41] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 19:29:49,010 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:29:49] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 19:29:49,012 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:29:49,270 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:29:49] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 19:29:49,664 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:29:49,667 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:29:49] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 19:29:49,671 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:29:50,426 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:29:50,428 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:29:50] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 19:30:06,475 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:30:06] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 19:30:38,890 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:30:38] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 19:30:38,893 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:30:39,135 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:30:39] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 19:30:39,689 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:30:39,689 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:30:39] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 19:30:39,698 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:30:40,460 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:30:40,467 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:30:40] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 19:30:40,863 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:30:40] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 19:30:40,863 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:30:41,118 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:30:41] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 19:30:41,523 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:30:41,731 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:30:41,732 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:30:41] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 19:30:42,247 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:30:42,249 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:30:42] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 19:30:54,812 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:30:54] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 19:31:06,616 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:31:06] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 19:31:15,977 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:31:15] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 19:31:15,980 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:31:16,226 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:31:16] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 19:31:16,971 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:31:16,974 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:31:16] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 19:31:16,979 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:31:17,810 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:31:17,812 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:31:17] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 19:31:57,609 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:31:57] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 19:31:57,625 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:31:57,893 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:31:57] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 19:31:59,304 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:31:59,306 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:31:59] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 19:31:59,617 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:32:00,756 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:32:00,758 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:32:00] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 19:32:05,519 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:32:05] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 19:32:05,828 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:32:05] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 19:32:05,829 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:32:06,419 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:32:06,434 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:32:06] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 19:32:37,316 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:32:37] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 19:32:37,316 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:32:37,583 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:32:37] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 19:32:38,106 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:32:38,106 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:32:38] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 19:32:38,116 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:32:38,900 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:32:38,900 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:32:38] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 19:32:43,181 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:32:43] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 19:32:43,181 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:32:43,448 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:32:43] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 19:32:43,737 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:32:43,753 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:32:43] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 19:32:43,753 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:32:44,564 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:32:44] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 19:32:44,564 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:32:44,806 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:32:44] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 19:32:44,834 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:32:44,836 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:32:44] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 19:32:45,183 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:32:45,187 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:32:45] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 19:32:45,193 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:32:46,041 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:32:46,043 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:32:46] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 19:32:51,180 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:32:51] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 19:32:51,180 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:32:51,421 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:32:51] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 19:32:51,896 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:32:51,896 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:32:51] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 19:32:51,896 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:32:52,462 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:32:52,464 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:32:52] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 19:34:49,364 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:34:49] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 19:34:49,382 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:34:49,701 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:34:49] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 19:34:50,856 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:34:50,858 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:34:50] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 19:34:51,164 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:34:51,911 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:34:51,913 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:34:51] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 19:34:54,552 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:34:54] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 19:34:54,947 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:34:54] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 19:34:54,953 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:34:55,630 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:34:55,630 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:34:55] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 19:34:55,940 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:34:56,708 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:34:56,711 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:34:56] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 19:34:58,059 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:34:58] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 19:34:58,363 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:34:58,376 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:34:58] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 19:34:58,924 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:34:58,926 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:34:58] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 19:34:59,233 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:34:59,987 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:34:59,989 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:34:59] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 19:35:00,373 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:35:00] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 19:35:00,678 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:35:00] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 19:35:00,680 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:35:01,216 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:35:01] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 19:35:01,218 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:35:01,408 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:35:01,409 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:35:01] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 19:35:01,476 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:35:01] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 19:35:01,765 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:35:01,930 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:35:01,933 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:35:01] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 19:35:02,115 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:35:02] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 19:35:02,115 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:35:02,366 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:35:02] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 19:35:02,462 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:35:02,463 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:35:02] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 19:35:02,634 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:35:02,675 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:35:02,677 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:35:02] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 19:35:02,946 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:35:02] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 19:35:03,263 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:35:03] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 19:35:03,349 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:35:03,349 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:35:03] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 19:35:03,666 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:35:04,565 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:35:04,567 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:35:04] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 19:42:04,193 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:42:04] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 19:42:04,193 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:42:04,453 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:42:04] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 19:42:05,008 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:42:05,008 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:42:05] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 19:42:05,028 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:42:05,713 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:42:05,713 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:42:05] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 19:44:43,673 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:44:43] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 19:45:25,050 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:45:25,850 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:45:25,850 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:45:25] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 19:45:25,850 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:45:26,167 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:45:26] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 19:45:26,459 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:45:26,459 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:45:26] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 19:45:26,459 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:45:26] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 19:45:55,057 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:45:55,833 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:45:55,835 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:45:55] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 19:46:07,634 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:46:08,449 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:46:08,451 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:46:08] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 19:46:08,765 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:46:08] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 19:46:08,766 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:46:09,077 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:46:09] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 19:46:09,598 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:46:09,601 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:46:09] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 19:46:11,065 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:46:11,939 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:46:11,941 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:46:11] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 19:46:11,947 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:46:12,263 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:46:12] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 19:46:12,582 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:46:12] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 19:46:12,724 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:46:12,727 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:46:12] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 19:46:41,077 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:46:41,906 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:46:41,909 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:46:41] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 19:47:10,763 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:47:11,460 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:47:11,460 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:47:11] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 19:47:41,082 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:47:41,898 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:47:41,898 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:47:41] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 19:48:10,766 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:48:11,416 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:48:11,418 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:48:11] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 19:48:41,078 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:48:41,813 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:48:41,816 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:48:41] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 19:48:50,502 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:48:55,559 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:48:55,559 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:48:55] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 19:48:55,894 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:48:55] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 19:48:55,895 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:48:56,206 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:48:56] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 19:48:56,623 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:48:56,624 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:48:56] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 19:49:10,075 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:49:10,777 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:49:10,777 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:49:10] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 19:49:10,782 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:49:11,103 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:49:11] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 19:49:11,422 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:49:11] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 19:49:11,607 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:49:11,608 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:49:11] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 19:49:12,658 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:49:13,543 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:49:13,545 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:49:13] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 19:49:13,549 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:49:13,863 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:49:13] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 19:49:14,228 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:49:14,321 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:49:14,321 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:49:14] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 19:49:15,022 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:49:15,022 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:49:15] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 19:49:15,345 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:49:15] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 19:49:15,346 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:49:15,653 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:49:15] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 19:49:15,924 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:49:15,926 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:49:15] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 19:49:25,498 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:49:26,321 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:49:26,321 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:49:26] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 19:49:26,321 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:49:26,636 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:49:26] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 19:49:26,953 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:49:26] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 19:49:26,990 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:49:26,992 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:49:26] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 19:49:55,508 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:49:56,484 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:49:56,486 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:49:56] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 19:50:25,200 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:50:25,821 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:50:25,823 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:50:25] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 19:50:43,943 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:50:44,695 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:50:44,695 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:50:44] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 19:50:44,710 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:50:45,026 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:50:45] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 19:50:45,340 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:50:45] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 19:50:45,441 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:50:45,441 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:50:45] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 19:50:59,914 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:51:00,633 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:51:00,633 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:51:00] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 19:51:00,640 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:51:00,958 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:51:00] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 19:51:01,272 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:51:01] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 19:51:01,362 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:51:01,362 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:51:01] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 19:51:07,040 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:51:07,839 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:51:07,842 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:51:07] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 19:51:07,847 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:51:08,155 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:51:08] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 19:51:08,473 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:51:08] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 19:51:08,539 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:51:08,540 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:51:08] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 19:51:37,168 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:51:37,972 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:51:37,975 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:51:37] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 19:51:44,777 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:51:45,499 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:51:45,502 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:51:45] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 19:51:45,818 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:51:45] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 19:51:45,820 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:51:46,137 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:51:46] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 19:51:46,552 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:51:46,555 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:51:46] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 19:51:50,219 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:51:51,161 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:51:51,162 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:51:51] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 19:51:51,167 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:51:51,485 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:51:51] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 19:51:51,785 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:51:51,785 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:51:51] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 19:51:51,785 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:51:51] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 19:51:55,836 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:51:56,445 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:51:56,445 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:51:56] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 19:51:56,450 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:51:56,768 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:51:56] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 19:51:57,073 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:51:57] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 19:51:57,180 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:51:57,182 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:51:57] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 19:52:25,845 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:52:26,627 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:52:26,630 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:52:26] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 19:52:42,131 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:52:42,695 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:52:42,695 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:52:42] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 19:52:43,013 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:52:43] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 19:52:43,015 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:52:43,326 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:52:43] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 19:52:43,561 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:52:43,561 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:52:43] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 19:53:12,442 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:53:13,241 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:53:13,241 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:53:13] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 19:53:42,138 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:53:42,843 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:53:42,843 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:53:42] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 19:54:12,083 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:54:12,883 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:54:12,883 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:54:12] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 19:54:12,883 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:54:13,199 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:54:13] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 19:54:13,517 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:54:13] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 19:54:13,793 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:54:13,795 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:54:13] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 19:54:17,510 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:54:18,100 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:54:18,100 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:54:18] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 19:54:18,116 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:54:18,433 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:54:18] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 19:54:18,736 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:54:18] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 19:54:18,831 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:54:18,831 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:54:18] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 19:54:23,317 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:54:24,152 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:54:24,165 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:54:24] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 19:54:24,168 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:54:24,483 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:54:24] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 19:54:24,802 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:54:24] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 19:54:24,817 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:54:24,817 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:54:24] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 19:54:42,100 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:54:42,824 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:54:42,824 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:54:42] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 19:55:07,451 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:55:08,453 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:55:08,453 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:55:08] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 19:55:08,761 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:55:08,777 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:55:08] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 19:55:09,090 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:55:09] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 19:55:09,691 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:55:09,707 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:55:09] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 19:55:37,767 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:55:38,583 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:55:38,583 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:55:38] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 19:56:07,457 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:56:08,233 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:56:08,236 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:56:08] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 19:56:37,774 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:56:38,571 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:56:38,573 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:56:38] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 19:57:07,450 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:57:08,208 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:57:08,210 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:57:08] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 19:57:12,891 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:57:12] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 19:57:37,169 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:57:37] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 19:57:37,454 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:57:38,457 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:57:38,457 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:57:38] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 19:57:52,985 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:57:53,751 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:57:53,752 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:57:53] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 19:57:53,752 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:57:54,071 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:57:54] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 19:57:54,386 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:57:54] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 19:57:54,438 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:57:54,438 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:57:54] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 19:58:23,000 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:58:23,855 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:58:23,855 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:58:23] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 19:58:29,100 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:58:29,834 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:58:29,837 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:58:29] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 19:58:30,150 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:58:30] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 19:58:30,150 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:58:30,457 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:58:30] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 19:58:30,885 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:58:30,885 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:58:30] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 19:58:57,097 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:58:57,404 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:58:58,121 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:58:58,121 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:58:58] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 19:58:58,211 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:58:58,211 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:58:58] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 19:58:58,232 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:58:58,538 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:58:58] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 19:58:58,850 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:58:58] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 19:58:59,055 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:58:59,066 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:58:59] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 19:58:59,864 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:59:00,520 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:59:00,523 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:59:00] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 19:59:00,524 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:59:00,847 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:59:00] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 19:59:01,157 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:59:01] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 19:59:01,323 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:59:01,323 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:59:01] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 19:59:29,881 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 19:59:31,160 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 19:59:31,160 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 19:59:31] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 19:59:59,565 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 20:00:00,339 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 20:00:00,341 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 20:00:00] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 20:00:28,650 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 20:00:28] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 20:00:29,552 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 20:00:30,212 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 20:00:30,212 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 20:00:30] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 20:00:42,245 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 20:00:42,806 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 20:00:42,806 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 20:00:42] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 20:00:42,822 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 20:00:43,117 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 20:00:43] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 20:00:43,444 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 20:00:43] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 20:00:43,516 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 20:00:43,516 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 20:00:43] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 20:01:12,261 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 20:01:13,055 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 20:01:13,055 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 20:01:13] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 20:01:15,550 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 20:01:16,246 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 20:01:16,246 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 20:01:16] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 20:01:16,563 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 20:01:16] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 20:01:16,563 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 20:01:16,873 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 20:01:16] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 20:01:17,306 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 20:01:17,308 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 20:01:17] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 20:01:34,409 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 20:01:35,060 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 20:01:35,060 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 20:01:35] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 20:01:35,060 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 20:01:35,377 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 20:01:35] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 20:01:35,685 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 20:01:35] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 20:01:35,825 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 20:01:35,827 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 20:01:35] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 20:01:37,044 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 20:01:37,793 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 20:01:37,793 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 20:01:37] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 20:01:37,793 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 20:01:38,196 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 20:01:38] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 20:01:38,511 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 20:01:38] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 20:01:38,803 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 20:01:38,805 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 20:01:38] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 20:02:04,427 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 20:02:05,133 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 20:02:05,133 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 20:02:05] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 20:02:34,104 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 20:02:34,826 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 20:02:34,829 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 20:02:34] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 20:03:04,429 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 20:03:05,109 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 20:03:05,109 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 20:03:05] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 20:03:34,110 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 20:03:34,893 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 20:03:34,893 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 20:03:34] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 20:04:04,416 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 20:04:05,153 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 20:04:05,153 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 20:04:05] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 20:04:34,111 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 20:04:34,987 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 20:04:34,987 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 20:04:34] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 20:05:04,418 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 20:05:05,060 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 20:05:05,060 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 20:05:05] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 20:05:34,111 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 20:05:34,795 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 20:05:34,795 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 20:05:34] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 20:06:04,423 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 20:06:05,199 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 20:06:05,199 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 20:06:05] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 20:06:34,107 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 20:06:34,837 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 20:06:34,837 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 20:06:34] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 20:07:04,436 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 20:07:05,167 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 20:07:05,169 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 20:07:05] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 20:07:34,099 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 20:07:34,798 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 20:07:34,798 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 20:07:34] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 20:07:56,628 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 20:07:56] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 20:07:56,883 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 20:07:56] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 20:08:04,101 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 20:08:04,848 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 20:08:04,850 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 20:08:04] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 20:08:13,553 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 20:08:14,259 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 20:08:14,259 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 20:08:14] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 20:08:14,259 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 20:08:14,578 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 20:08:14] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 20:08:14,881 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 20:08:14] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 20:08:15,261 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 20:08:15,263 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 20:08:15] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 20:08:43,572 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 20:08:44,444 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 20:08:44,449 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 20:08:44] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 20:08:46,406 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 20:08:47,106 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 20:08:47,106 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 20:08:47] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 20:08:47,106 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 20:08:47,438 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 20:08:47] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 20:08:47,744 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 20:08:47] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 20:08:47,838 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 20:08:47,838 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 20:08:47] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 20:08:58,105 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 20:08:58] "OPTIONS /api/chat HTTP/1.1" 200 -
+2025-10-18 20:08:58,389 - __main__ - INFO - GLM对话请求 - 角色: socrates, 消息长度: 2
+2025-10-18 20:08:58,389 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 20:08:59,105 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 20:08:59,105 - __main__ - ERROR - GLM API HTTP错误: 401 Client Error: Unauthorized for url: https://open.bigmodel.cn/api/paas/v4/chat/completions
+2025-10-18 20:08:59,137 - __main__ - INFO - GLM生成回复长度: 19
+2025-10-18 20:08:59,137 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 20:08:59] "POST /api/chat HTTP/1.1" 200 -
+2025-10-18 20:09:10,441 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 20:09:10] "OPTIONS /api/chat HTTP/1.1" 200 -
+2025-10-18 20:09:10,753 - __main__ - INFO - GLM对话请求 - 角色: socrates, 消息长度: 2
+2025-10-18 20:09:10,753 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 20:09:11,572 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 20:09:11,573 - __main__ - ERROR - GLM API HTTP错误: 401 Client Error: Unauthorized for url: https://open.bigmodel.cn/api/paas/v4/chat/completions
+2025-10-18 20:09:11,574 - __main__ - INFO - GLM生成回复长度: 19
+2025-10-18 20:09:11,574 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 20:09:11] "POST /api/chat HTTP/1.1" 200 -
+2025-10-18 20:09:13,253 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 20:09:14,031 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 20:09:14,031 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 20:09:14] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 20:09:16,108 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 20:09:16,849 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 20:09:16,851 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 20:09:16] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 20:09:37,633 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 20:09:37] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 20:09:37,899 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 20:09:37] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 20:09:43,560 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 20:09:44,365 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 20:09:44,365 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 20:09:44] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 20:09:46,097 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 20:09:46,987 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 20:09:46,987 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 20:09:46] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 20:09:55,364 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 20:09:55] "OPTIONS /api/chat HTTP/1.1" 200 -
+2025-10-18 20:09:55,630 - __main__ - INFO - GLM对话请求 - 角色: spiderman, 消息长度: 2
+2025-10-18 20:09:55,630 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 20:09:56,381 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 20:09:56,381 - __main__ - ERROR - GLM API HTTP错误: 401 Client Error: Unauthorized for url: https://open.bigmodel.cn/api/paas/v4/chat/completions
+2025-10-18 20:09:56,381 - __main__ - INFO - GLM生成回复长度: 26
+2025-10-18 20:09:56,381 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 20:09:56] "POST /api/chat HTTP/1.1" 200 -
+2025-10-18 20:10:05,066 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 20:10:05] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 20:10:05,381 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 20:10:05] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 20:10:13,255 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 20:10:14,097 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 20:10:14,097 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 20:10:14] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 20:10:17,008 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 20:10:17] "OPTIONS /api/chat HTTP/1.1" 200 -
+2025-10-18 20:10:17,265 - __main__ - INFO - GLM对话请求 - 角色: socrates, 消息长度: 1
+2025-10-18 20:10:17,265 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 20:10:17,944 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 20:10:17,944 - __main__ - ERROR - GLM API HTTP错误: 401 Client Error: Unauthorized for url: https://open.bigmodel.cn/api/paas/v4/chat/completions
+2025-10-18 20:10:17,944 - __main__ - INFO - GLM生成回复长度: 19
+2025-10-18 20:10:17,944 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 20:10:17] "POST /api/chat HTTP/1.1" 200 -
+2025-10-18 20:10:26,394 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 20:10:26] "OPTIONS /api/chat HTTP/1.1" 200 -
+2025-10-18 20:10:26,711 - __main__ - INFO - GLM对话请求 - 角色: socrates, 消息长度: 1
+2025-10-18 20:10:26,711 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 20:10:27,424 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 20:10:27,425 - __main__ - ERROR - GLM API HTTP错误: 401 Client Error: Unauthorized for url: https://open.bigmodel.cn/api/paas/v4/chat/completions
+2025-10-18 20:10:27,426 - __main__ - INFO - GLM生成回复长度: 19
+2025-10-18 20:10:27,426 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 20:10:27] "POST /api/chat HTTP/1.1" 200 -
+2025-10-18 20:10:34,461 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 20:10:34] "OPTIONS /api/chat HTTP/1.1" 200 -
+2025-10-18 20:10:34,776 - __main__ - INFO - GLM对话请求 - 角色: socrates, 消息长度: 1
+2025-10-18 20:10:34,776 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 20:10:35,526 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 20:10:35,526 - __main__ - ERROR - GLM API HTTP错误: 401 Client Error: Unauthorized for url: https://open.bigmodel.cn/api/paas/v4/chat/completions
+2025-10-18 20:10:35,526 - __main__ - INFO - GLM生成回复长度: 19
+2025-10-18 20:10:35,541 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 20:10:35] "POST /api/chat HTTP/1.1" 200 -
+2025-10-18 20:10:43,246 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 20:10:44,034 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 20:10:44,036 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 20:10:44] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 20:10:45,391 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 20:10:45] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 20:10:45,656 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 20:10:45] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 20:11:13,245 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 20:11:14,007 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 20:11:14,008 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 20:11:14] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 20:11:43,576 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 20:11:44,470 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 20:11:44,470 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 20:11:44] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 20:12:13,251 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 20:12:13,901 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 20:12:13,901 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 20:12:13] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 20:12:43,559 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 20:12:44,409 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 20:12:44,409 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 20:12:44] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 20:13:13,255 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 20:13:14,137 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 20:13:14,140 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 20:13:14] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 20:13:43,570 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 20:13:44,461 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 20:13:44,468 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 20:13:44] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 20:14:13,251 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 20:14:13,979 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 20:14:13,979 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 20:14:13] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 20:14:43,559 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 20:14:44,339 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 20:14:44,342 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 20:14:44] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 20:15:13,255 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 20:15:14,172 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 20:15:14,172 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 20:15:14] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 20:15:18,978 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 20:15:19,695 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 20:15:19,697 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 20:15:19] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 20:15:19,702 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 20:15:20,013 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 20:15:20] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 20:15:20,329 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 20:15:20] "GET /api/characters HTTP/1.1" 200 -
+2025-10-18 20:15:20,398 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 20:15:20,400 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 20:15:20] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 20:15:48,989 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 20:15:49,820 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 20:15:49,820 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 20:15:49] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 20:16:18,686 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 20:16:19,430 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 20:16:19,430 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 20:16:19] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 20:16:48,996 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 20:16:49,851 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 20:16:49,851 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 20:16:49] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 20:17:18,674 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 20:17:19,678 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 20:17:19,678 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 20:17:19] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 20:17:48,977 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 20:17:49,903 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 20:17:49,904 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 20:17:49] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 20:18:18,688 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 20:18:19,483 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 20:18:19,483 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 20:18:19] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 20:18:48,996 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 20:18:49,991 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 20:18:49,993 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 20:18:49] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 20:19:18,675 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 20:19:19,381 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 20:19:19,396 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 20:19:19] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 20:19:48,983 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 20:19:49,718 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 20:19:49,718 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 20:19:49] "GET /api/health HTTP/1.1" 200 -
+2025-10-18 20:20:18,674 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): open.bigmodel.cn:443
+2025-10-18 20:20:19,529 - urllib3.connectionpool - DEBUG - https://open.bigmodel.cn:443 "POST /api/paas/v4/chat/completions HTTP/1.1" 401 70
+2025-10-18 20:20:19,532 - werkzeug - INFO - 127.0.0.1 - - [18/Oct/2025 20:20:19] "GET /api/health HTTP/1.1" 200 -

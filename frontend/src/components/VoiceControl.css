@@ -1,0 +1,388 @@
+/* 语音控制组件样式 */
+.voice-control {
+  background: #f8f9fa;
+  border-radius: 12px;
+  padding: 20px;
+  margin: 20px 0;
+  border: 1px solid #e9ecef;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.voice-control.unsupported {
+  background: #fff3cd;
+  border-color: #ffeaa7;
+  text-align: center;
+}
+
+.unsupported-message {
+  padding: 20px;
+}
+
+.unsupported-message .warning-icon {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.unsupported-message p {
+  margin: 0 0 8px 0;
+  color: #856404;
+  font-weight: 500;
+}
+
+.unsupported-message small {
+  color: #856404;
+  opacity: 0.8;
+}
+
+/* 错误提示 */
+.error-banner {
+  background: #f8d7da;
+  border: 1px solid #f5c6cb;
+  color: #721c24;
+  padding: 12px 16px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  display: flex;
+  justify-content: between;
+  align-items: center;
+}
+
+.error-banner span {
+  flex: 1;
+}
+
+.close-btn {
+  background: none;
+  border: none;
+  font-size: 1.2rem;
+  color: #721c24;
+  cursor: pointer;
+  padding: 0;
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.close-btn:hover {
+  background: rgba(114, 28, 36, 0.1);
+  border-radius: 50%;
+}
+
+/* 控制区域 */
+.control-section {
+  margin-bottom: 24px;
+}
+
+.control-section:last-child {
+  margin-bottom: 0;
+}
+
+.control-section h4 {
+  margin: 0 0 16px 0;
+  color: #495057;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+/* 按钮样式 */
+.listen-btn,
+.speak-btn,
+.stop-speak-btn,
+.clear-btn {
+  border: none;
+  border-radius: 8px;
+  padding: 12px 20px;
+  font-size: 0.95rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.listen-btn {
+  background: #007bff;
+  color: white;
+}
+
+.listen-btn:hover:not(:disabled) {
+  background: #0056b3;
+  transform: translateY(-1px);
+}
+
+.listen-btn.active {
+  background: #dc3545;
+  animation: pulse 2s infinite;
+}
+
+.listen-btn.active:hover:not(:disabled) {
+  background: #c82333;
+}
+
+.speak-btn {
+  background: #28a745;
+  color: white;
+}
+
+.speak-btn:hover:not(:disabled) {
+  background: #218838;
+  transform: translateY(-1px);
+}
+
+.speak-btn.active {
+  background: #ffc107;
+  color: #212529;
+}
+
+.speak-btn.active:hover:not(:disabled) {
+  background: #e0a800;
+}
+
+.stop-speak-btn {
+  background: #6c757d;
+  color: white;
+  margin-left: 8px;
+}
+
+.stop-speak-btn:hover {
+  background: #545b62;
+}
+
+.clear-btn {
+  background: #6c757d;
+  color: white;
+  padding: 6px 12px;
+  font-size: 0.85rem;
+}
+
+.clear-btn:hover {
+  background: #545b62;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none !important;
+}
+
+/* 识别结果显示 */
+.recognition-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.transcript-display {
+  background: white;
+  border: 1px solid #dee2e6;
+  border-radius: 8px;
+  padding: 16px;
+  position: relative;
+}
+
+.transcript-display label {
+  display: block;
+  font-size: 0.85rem;
+  color: #6c757d;
+  margin-bottom: 8px;
+  font-weight: 500;
+}
+
+.transcript-text {
+  font-size: 1rem;
+  line-height: 1.5;
+  color: #495057;
+  margin-bottom: 12px;
+  min-height: 24px;
+}
+
+.transcript-display .clear-btn {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+}
+
+/* 语音合成控制 */
+.synthesis-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* 语音参数调节 */
+.voice-options {
+  background: white;
+  border: 1px solid #dee2e6;
+  border-radius: 8px;
+  padding: 16px;
+}
+
+.option-group {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.option-group:last-child {
+  margin-bottom: 0;
+}
+
+.option-group label {
+  min-width: 40px;
+  font-size: 0.9rem;
+  color: #495057;
+  font-weight: 500;
+}
+
+.option-group input[type="range"] {
+  flex: 1;
+  height: 4px;
+  background: #e9ecef;
+  border-radius: 2px;
+  outline: none;
+  -webkit-appearance: none;
+}
+
+.option-group input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 16px;
+  height: 16px;
+  background: #007bff;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.option-group input[type="range"]::-moz-range-thumb {
+  width: 16px;
+  height: 16px;
+  background: #007bff;
+  border-radius: 50%;
+  cursor: pointer;
+  border: none;
+}
+
+.option-group span {
+  min-width: 30px;
+  font-size: 0.85rem;
+  color: #6c757d;
+  text-align: right;
+}
+
+/* 状态指示器 */
+.status-indicators {
+  display: flex;
+  gap: 16px;
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px solid #e9ecef;
+}
+
+.status-indicator {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.85rem;
+  color: #6c757d;
+}
+
+.status-indicator.active {
+  color: #28a745;
+}
+
+.indicator-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #6c757d;
+  transition: all 0.3s ease;
+}
+
+.status-indicator.active .indicator-dot {
+  background: #28a745;
+  animation: blink 1.5s infinite;
+}
+
+/* 动画效果 */
+@keyframes pulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(220, 53, 69, 0.4);
+  }
+  70% {
+    box-shadow: 0 0 0 10px rgba(220, 53, 69, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(220, 53, 69, 0);
+  }
+}
+
+@keyframes blink {
+  0%, 50% {
+    opacity: 1;
+  }
+  51%, 100% {
+    opacity: 0.3;
+  }
+}
+
+/* 按钮图标和文本 */
+.btn-icon {
+  font-size: 1.1rem;
+}
+
+.btn-text {
+  font-weight: 500;
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+  .voice-control {
+    padding: 16px;
+    margin: 16px 0;
+  }
+  
+  .option-group {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 8px;
+  }
+  
+  .option-group label {
+    min-width: auto;
+  }
+  
+  .status-indicators {
+    flex-direction: column;
+    gap: 8px;
+  }
+  
+  .listen-btn,
+  .speak-btn {
+    width: 100%;
+    justify-content: center;
+  }
+  
+  .transcript-display .clear-btn {
+    position: static;
+    align-self: flex-end;
+  }
+}
+
+@media (max-width: 480px) {
+  .voice-control {
+    padding: 12px;
+  }
+  
+  .control-section h4 {
+    font-size: 1rem;
+  }
+  
+  .listen-btn,
+  .speak-btn {
+    padding: 10px 16px;
+    font-size: 0.9rem;
+  }
+}
